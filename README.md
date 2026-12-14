@@ -1,9 +1,15 @@
 # GPU Launcher · 核显 / 独显分别调用
 
+[![build](https://github.com/f-engtang/GPU-Launcher/actions/workflows/build.yml/badge.svg)](https://github.com/f-engtang/GPU-Launcher/actions/workflows/build.yml)
+[![release](https://img.shields.io/github/v/release/f-engtang/GPU-Launcher)](https://github.com/f-engtang/GPU-Launcher/releases/latest)
+[![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 > A 40 KB portable Windows tool that lets you choose **which GPU each app runs on** (iGPU vs. discrete GPU), remember the choice, and launch it in one click. No install, no admin rights, no background service.
 
 给每个程序单独指定**核显**还是**独显**，记住设置，一键启动。
 不装驱动、不需要管理员权限、没有后台常驻进程，就一个 40 KB 的单文件 exe。
+
+**下载**：[最新版本的 GPU-Launcher.exe](https://github.com/f-engtang/GPU-Launcher/releases/latest)（42 KB，双击即用）
 
 ![主界面](docs/screenshot-main.png)
 
